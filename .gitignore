@@ -1,0 +1,16 @@
+# окружение и кэши
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.ruff_cache/
+
+# веса и архивы
+/demo-full/
+/demo-last2/
+/demo-lora/
+*.safetensors
+*.zip
+
+# черновики и текст защиты
+/old_notebooks/
+/defense.md
